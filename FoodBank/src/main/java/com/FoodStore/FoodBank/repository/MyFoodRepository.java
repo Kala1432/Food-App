@@ -1,0 +1,13 @@
+package com.FoodStore.FoodBank.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.FoodStore.FoodBank.entity.MyFoodList;
+
+@Repository
+public interface MyFoodRepository extends JpaRepository<MyFoodList,Integer>{
+	
+
+
+}
